@@ -57,3 +57,5 @@ bool Status::on_header(CommandContext& ctx)
 MQTT_COMMAND(Status);
 WS_COMMAND(Status);
 TELEGRAM_COMMAND(Status);
+AI_COMMAND(Status);
+AI_CONTEXT(Status);

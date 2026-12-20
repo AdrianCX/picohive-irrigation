@@ -42,3 +42,4 @@ bool Stop::on_header(CommandContext& ctx)
 
 TELEGRAM_COMMAND(Stop);
 CALENDAR_COMMAND(Stop);
+AI_COMMAND(Stop);

@@ -53,13 +53,15 @@ target_link_libraries(irrigation ${APP_LIBRARIES})
 
 # Every command in src/commands/, plus the os's own (config, upgrade, reboot,
 # ...), telegram's /start and the calendar status, for mqtt, the page
-# websocket, the chat and calendar events.
+# websocket, the chat and calendar events. The development commands
+# (log/redirect, version) are tools on the board's MCP server.
 pico_commands_add(irrigation
   ${CMAKE_CURRENT_SOURCE_DIR}/src/commands
   ${PICO_BUILTIN_COMMANDS}
   ${PICO_SIMPLE_CONFIG_COMMANDS}
   ${PICO_TELEGRAM_COMMANDS}
   ${PICO_CALENDAR_COMMANDS}
+  ${PICO_DEV_COMMANDS}
   )
 
 pico_add_extra_outputs(irrigation)

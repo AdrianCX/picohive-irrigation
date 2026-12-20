@@ -71,3 +71,4 @@ bool Water::on_header(CommandContext& ctx)
 //WS_COMMAND(Water);
 TELEGRAM_COMMAND(Water);
 CALENDAR_COMMAND(Water);
+AI_COMMAND(Water);

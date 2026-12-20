@@ -15,6 +15,7 @@ file, You can obtain one at https://mozilla.org/MPL/2.0/.
 #include "pico_logger.h"
 #include "session.h"
 
+#include "ai_tools.h"
 #include "app_config.h"
 #include "calendar_commands.h"
 #include "command_request_handler.h"
@@ -52,6 +53,11 @@ void on_boot()
     IrrigationManager::get_instance()->set_valve(1, 18, 19, 15);
     IrrigationManager::get_instance()->set_buttons(13, 12);
     IrrigationManager::get_instance()->initialize();
+
+    AiTools::set_instructions(
+        "It is a garden irrigation controller with two latching valves: 1 left, 2 right, 0 means both. "
+        "water/<valve>/<time> opens for 90s or 10m, 60 minutes at most; stop/<valve> closes; "
+        "status says what each valve is doing.");
 }
 
 // Access point if not configured - otherwise user needs to use universal flash nuke to get rid of the config.

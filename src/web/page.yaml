@@ -7,6 +7,7 @@ config:                      # the Config tab; General and Server are always the
   calendar:                  # calendar events run water/stop
     id_example: garden
     allowed_example: water stop
+  mcp: on                    # the board's commands as MCP tools (os/docs/commands.md)
 
 tabs:                        # the row of tabs after Config; Firmware stays last
   firmware: on
